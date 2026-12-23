@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+*.onnx
+web/_tmp/
+notebooks/*_run.ipynb
+notebooks/model.json
+catboost_info/
+kaggle_nb/caredays.ipynb

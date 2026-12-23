@@ -1,0 +1,13 @@
+{
+  "id": "keiharry/caredays-care-day-forecast",
+  "title": "CareDays: care-day forecast",
+  "code_file": "caredays.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["petfinder-ai-fur-good"],
+  "kernel_sources": []
+}

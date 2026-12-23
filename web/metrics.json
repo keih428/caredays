@@ -1,0 +1,87 @@
+{
+ "n_listings": 14993,
+ "n_rescuers": 5595,
+ "qwk_random": 0.491,
+ "logloss_random": 1.233,
+ "qwk_rescuer": 0.458,
+ "logloss_rescuer": 1.286,
+ "logloss_prior": 1.465,
+ "deciles": [
+  [
+   21.3,
+   20.6
+  ],
+  [
+   27.6,
+   26.9
+  ],
+  [
+   31.8,
+   32.2
+  ],
+  [
+   35.7,
+   35.2
+  ],
+  [
+   39.9,
+   40.1
+  ],
+  [
+   45.4,
+   45.4
+  ],
+  [
+   52.2,
+   53.0
+  ],
+  [
+   60.4,
+   61.4
+  ],
+  [
+   70.8,
+   71.7
+  ],
+  [
+   83.8,
+   84.4
+  ]
+ ],
+ "rescuers_eval": 507,
+ "coverage_independent": 0.717,
+ "coverage_shared": [
+  {
+   "tau": 0.1,
+   "coverage": 0.778,
+   "width": 0.6
+  },
+  {
+   "tau": 0.12,
+   "coverage": 0.821,
+   "width": 0.59
+  }
+ ],
+ "tau_used": 0.11,
+ "rescuer_error_30_with_history": 0.133,
+ "logloss_rescuer_no_history": 1.359,
+ "rescuer_error_30_no_history": 0.184,
+ "rescuer_error_30_prior": 0.214,
+ "share_with_history": 0.706,
+ "first_time": {
+  "coverage_independent": 0.565,
+  "coverage_shared": [
+   {
+    "tau": 0.22,
+    "coverage": 0.779,
+    "width": 0.77
+   },
+   {
+    "tau": 0.24,
+    "coverage": 0.829,
+    "width": 0.76
+   }
+  ],
+  "tau": 0.23
+ }
+}
