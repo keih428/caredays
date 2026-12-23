@@ -2,4 +2,5 @@ name = "caredays-checkout"
 main = "index.js"
 compatibility_date = "2026-12-01"
 [vars]
-ALLOWED_ORIGIN = "https://example.github.io/caredays"  # 公開の URL が決まったら書き換える
+ALLOWED_ORIGIN = "https://keih428.github.io"
+SITE_URL = "https://keih428.github.io/caredays"
