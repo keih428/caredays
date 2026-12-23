@@ -47,7 +47,7 @@ for r in rng.permutation(cand):
         pets.append({'id':row.PetID,'name':(row.Name if isinstance(row.Name,str) and len(row.Name)<24 else 'No name'),'x':x,'listed_days':int(rng.randint(0,40))})
     demo.append({'name':'Rescuer D','state':labels['state'].get(int(st),''),'pets':pets,'hist':{},'first_time':True})
     break
-cfg={'tau30':0.22,'daily_cost':{'cat':6,'dog':9},'vet':{'vaccine':150,'deworm':30,'sterilise_cat':200,'sterilise_dog':400}}
+cfg={'checkout_url':'https://caredays-checkout.keih428.workers.dev','tau30':0.22,'daily_cost':{'cat':6,'dog':9},'vet':{'vaccine':150,'deworm':30,'sterilise_cat':200,'sterilise_dog':400}}
 json.dump({'labels':labels,'demo':demo,'cfg':cfg},open('web/data.json','w'),separators=(',',':'))
 # 確認用:Python の確率(JS の実装と合わせる)
 chk=mdl.predict_proba(X[cols].iloc[:3]); json.dump({'x':[{c:(None if pd.isna(v) else float(v)) for c,v in X[cols].iloc[i].items()} for i in range(3)],'p':chk.round(6).tolist()},open('web/check.json','w'))

@@ -2,7 +2,7 @@ import { predictProba, sampleCare, mulberry32, gauss } from './model.js';
 import { photoFeatures } from './imgfeat.js';
 
 const H = 30, N = 400;
-const [model, data, metrics] = await Promise.all(['model.json', 'data.json', 'metrics.json'].map(f => fetch(f).then(r => r.json())));
+const [model, data, metrics] = await Promise.all(['model.json', 'data.json?v=3', 'metrics.json'].map(f => fetch(f).then(r => r.json())));
 const { labels, demo, cfg } = data;
 cfg.tau30 = metrics.tau_used ?? cfg.tau30;  // 検証で決めた救助者の共通のずれ(実績のある救助者)
 cfg.tau30_first = metrics.first_time?.tau ?? cfg.tau30;  // 初めての救助者
